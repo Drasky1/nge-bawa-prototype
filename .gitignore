@@ -1,0 +1,48 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Blender backup & temporary files
+*.blend1
+*.blend2
+*.blend@
+__pycache__/
+*.pyc
+
+# Unity generated folders (never commit!)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+!PlayablePrototype/vendor/three/build/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+[Rr]ecordings/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+
+# Godot 4 (cache & per-user data; keep *.import files committed)
+.godot/
+/android/
+*.keystore
+export_presets.cfg.bak
